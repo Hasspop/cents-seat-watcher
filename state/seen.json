@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-29T12:15:23.704Z",
+  "updatedAt": "2026-11-29T20:34:30.372Z",
   "lastHeartbeatAt": "2026-11-29T12:15:23.704Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -13,8 +13,8 @@
           "lastSeatsOn": "2026-11-26"
         },
         "CENT@UNI|Universita' degli studi di Messina|MESSINA|17/12/2026": {
-          "availability": "OPEN_LIMITED",
-          "seats": 2,
+          "availability": "FULL",
+          "seats": null,
           "lastSeats": 2,
           "lastSeatsOn": "2026-11-29"
         },
