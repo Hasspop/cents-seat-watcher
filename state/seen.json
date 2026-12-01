@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T00:21:25.732Z",
+  "updatedAt": "2026-12-01T16:19:49.327Z",
   "lastHeartbeatAt": "2026-12-01T00:21:25.732Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -25,6 +25,12 @@
           "lastSeatsOn": null
         },
         "CENT@HOME|Politecnico di Milano|MILANO|17/12/2026": {
+          "availability": "FULL",
+          "seats": null,
+          "lastSeats": null,
+          "lastSeatsOn": null
+        },
+        "CENT@HOME|Università Ca' Foscari Venezia|VENEZIA|17/12/2026": {
           "availability": "FULL",
           "seats": null,
           "lastSeats": null,
